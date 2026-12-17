@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #f8f9fd; --foreground: #0f1535; --card: #ffffff; --muted: #eef0f8; --muted-foreground: #5b6280;
+  --border: #e2e5f0; --primary: #6d3ae8; --primary-foreground: #ffffff; --ring: #6d3ae8;
+}
+.dark {
+  --background: #070b1f; --foreground: #e8ebfa; --card: #0f1535; --muted: #1a2147; --muted-foreground: #a0a8cc;
+  --border: #252d5c; --primary: #8b5cf6; --primary-foreground: #ffffff; --ring: #8b5cf6;
+  color-scheme: dark;
+}
+@theme inline {
+  --color-background: var(--background); --color-foreground: var(--foreground); --color-card: var(--card);
+  --color-muted: var(--muted); --color-muted-foreground: var(--muted-foreground); --color-border: var(--border);
+  --color-primary: var(--primary); --color-primary-foreground: var(--primary-foreground); --color-ring: var(--ring);
+}
+@layer base {
+  * { border-color: var(--border); }
+  body { background: var(--background); color: var(--foreground); font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  button:not(:disabled) { cursor: pointer; }
+}
+@utility bg-brand { background-image: linear-gradient(110deg, #7c3aed, #2563eb); }
+@utility text-brand { background-image: linear-gradient(110deg, #7c3aed, #2563eb); background-clip: text; color: transparent; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
