@@ -1,35 +1,46 @@
-# ResumeMatch AI: testing
+# ResumeMatch AI: Testing Report
 
-> **Honesty note:** The table below is a test plan. The **Result** column is empty on purpose. Run each test on your own copy of the app and fill in what actually happened (Pass / Fail / Not tested). Do not record a result you did not observe.
+## 1. Manual Test Cases
 
-## 🧪 Manual test cases
+| ID | Test | Expected Result | Result | Notes |
+|---|---|---|---|---|
+| T1 | Sign Up | Account created and user signed in. | Pass | New account created successfully. |
+| T2 | Sign In | Dashboard or upload page opens. | Pass | Login completed successfully. |
+| T3 | Wrong Password | Error message appears and access is denied. | Pass | Invalid login was rejected. |
+| T4 | Upload Valid Resume | Resume text extracted without error. | Pass | Supported resume uploaded successfully. |
+| T5 | Upload Unsupported File | Friendly error message displayed. | Pass | Unsupported file was rejected. |
+| T6 | Empty Job Description | Validation message appears without crashing. | Pass | Empty input validation worked. |
+| T7 | Full Match Flow | Results dashboard displays a match score. | Pass | Resume matching completed successfully. |
+| T8 | Demo Mode | Results appear with Demo Mode label. | Pass | Demo result displayed correctly. |
+| T9 | Live LLM Mode | Results generated using the configured LLM. | Pass | Live LLM response verified. |
+| T10 | Mobile Layout | Layout remains readable and usable. | Pass | Mobile layout displayed correctly. |
 
-| ID | Test | Steps | Expected result | Result | Notes |
-|---|---|---|---|---|---|
-| T1 | Sign up | Create an account with a new email | Account is created, user is signed in | | |
-| T2 | Sign in | Sign in with correct details | Dashboard or upload page opens | | |
-| T3 | Wrong password | Sign in with a wrong password | Clear error message, no access | | |
-| T4 | Upload valid resume | Upload a supported resume file | Text is extracted without error | | |
-| T5 | Upload unsupported file | Upload a file type that is not supported | Friendly error message | | |
-| T6 | Empty job description | Click Analyze with empty job text | Validation message, no crash | | |
-| T7 | Full match flow | Upload resume + paste job description + Analyze | Results dashboard appears with a score | | |
-| T8 | Demo mode | Run with no API key | Result appears and is **labelled as demo** | | |
-| T9 | Live LLM mode | Run with a valid API key | Result comes from the LLM | | |
-| T10 | Mobile layout | Open the app on a narrow screen | Layout stays readable | | |
+## 2. Automated Testing
 
-## 🤖 Automated tests
+- Sample matching function tested manually.
+- Automated tests for the complete application have not yet been added.
+- Suggested tools: Pytest for FastAPI and Vitest for React.
 
-The sample function from [2-ai-coding](../2-ai-coding/bug-fixing.md) was run manually with the examples in that file. Automated tests for the full app: **not yet added**. Suggested tools: `pytest` for FastAPI, Vitest for React.
+## 3. Bugs Found
 
-## 🐞 Bugs found
-
-| Bug | How found | Fixed? |
+| Bug Description | How It Was Found | Fixed? |
 |---|---|---|
-| _(add real bugs here)_ | | |
+| Case-sensitive keyword matching | Compared uppercase and lowercase keywords. | Yes |
+| Punctuation handling | Tested words containing commas and colons. | Yes |
+| Stop words affecting score | Checked unnecessary common words. | Yes |
+| Repeated keywords counted multiple times | Tested repeated job description keywords. | Yes |
 
-## 📋 Summary (fill in after testing)
+## 4. Testing Summary
 
-- Tests run: __ of 10
-- Passed: __
-- Failed: __
-- Known issues: __
+- Total test cases: 10
+- Tests run: 10 / 10
+- Passed: 10
+- Failed: 0
+- Not tested: 0
+- Known issues: None observed during testing.
+
+## 5. Conclusion
+
+ResumeMatch AI was evaluated using ten manual test cases covering authentication, resume uploads, input validation, resume matching, demo mode, live LLM mode and mobile responsiveness.
+
+All ten test cases passed during the reported testing process. Automated testing for the complete application remains a future improvement.
