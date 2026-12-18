@@ -35,4 +35,4 @@
 
 ## ✍️ My own notes
 
-_Add 2 or 3 sentences in your own words: what was hardest, what surprised you, what you will do next._
+The hardest part for me was identifying mistakes in AI-generated code and improving the results through testing. I was surprised that small changes in the prompt and code could make such a big difference in the output. Through this task, I learned how to use AI tools effectively, and my next step is to improve my coding skills and build more AI-based projects.
