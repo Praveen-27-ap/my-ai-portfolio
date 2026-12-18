@@ -1,0 +1,30 @@
+# Render "Blueprint" for the backend. If this project sits in a sub-folder of your repo,
+# Render only reads render.yaml from the repo ROOT, so use the manual dashboard steps in DEPLOYMENT.md instead.
+services:
+  - type: web
+    name: resumematch-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips='*'
+    healthCheckPath: /api/status
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: ALLOWED_HOSTS
+        value: "*.onrender.com,localhost,127.0.0.1"
+      - key: CORS_ORIGINS
+        sync: false   # set in dashboard: your Vercel URL
+      - key: REQUIRE_AUTH
+        value: "true"
+      - key: SUPABASE_URL
+        sync: false   # set in dashboard: Supabase Project URL
+      - key: SUPABASE_ANON_KEY
+        sync: false   # set in dashboard: Supabase anon/publishable key (NOT the service_role key)
+      - key: DATABASE_URL
+        sync: false   # set in dashboard: Supabase connection string
+      - key: GEMINI_API_KEY
+        sync: false   # set in dashboard
+      - key: GEMINI_MODEL
+        sync: false
