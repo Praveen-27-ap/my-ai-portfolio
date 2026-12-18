@@ -11,7 +11,9 @@
 
 > A beginner-friendly collection of my work learning to use AI tools well: writing better prompts, coding and debugging with AI help, getting more done, and building a small AI project.
 
----👨‍💻 About Me
+---
+
+## 👨‍💻 About Me
 
 👨‍🎓 Name: Praveen AP
 
@@ -29,7 +31,7 @@
 
 🛠️ Project: ResumeMatch AI – An AI-powered resume and job description matching application.
 
-🧰 Technical Skills
+## 🧰 Technical Skills
 
 💻 Programming Languages: Python, Java, TypeScript
 
