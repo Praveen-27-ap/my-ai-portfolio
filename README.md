@@ -11,7 +11,39 @@
 
 > A beginner-friendly collection of my work learning to use AI tools well: writing better prompts, coding and debugging with AI help, getting more done, and building a small AI project.
 
----
+---👨‍💻 About Me
+
+👨‍🎓 Name: Praveen AP
+
+🎓 Course: B.E. Computer Science and Engineering (CSE)
+
+🏫 College: Sathyabama Institute of Science and Technology, Chennai
+
+📅 Batch: 2024–2028
+
+💻 Interested In: Artificial Intelligence, Machine Learning, and Software Development.
+
+🚀 Career Goal: To become a skilled software professional and build innovative AI-powered applications.
+
+🌱 Currently Learning: AI tools, Python programming, full-stack development, problem-solving, and machine learning.
+
+🛠️ Project: ResumeMatch AI – An AI-powered resume and job description matching application.
+
+🧰 Technical Skills
+
+💻 Programming Languages: Python, Java, TypeScript
+
+🌐 Frontend: React, Tailwind CSS
+
+⚙️ Backend: FastAPI
+
+🗄️ Database: SQL, PostgreSQL, Supabase
+
+🤖 AI Tools: Claude, Google Gemini
+
+🧠 AI Skills: Prompt Engineering, AI-assisted coding, debugging, and AI application development
+
+🔧 Other Skills: Git, GitHub, Markdown
 
 ## 👋 About this portfolio
 
